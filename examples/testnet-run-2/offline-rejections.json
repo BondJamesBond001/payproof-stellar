@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "network": "testnet",
+  "mode": "offline",
+  "warning": "Offline evidence is an untrusted snapshot; consistency checks do not prove settlement.",
+  "results": [
+    {
+      "invoice_id": "wrong-issuer",
+      "status": "mismatch",
+      "reasons": [
+        "asset_issuer_mismatch"
+      ],
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "operation_id": null
+    },
+    {
+      "invoice_id": "wrong-amount",
+      "status": "mismatch",
+      "reasons": [
+        "amount_mismatch"
+      ],
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "operation_id": null
+    },
+    {
+      "invoice_id": "wrong-memo",
+      "status": "mismatch",
+      "reasons": [
+        "memo_bytes_mismatch"
+      ],
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "operation_id": null
+    },
+    {
+      "invoice_id": "wrong-payer",
+      "status": "mismatch",
+      "reasons": [
+        "payer_mismatch"
+      ],
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "operation_id": null
+    },
+    {
+      "invoice_id": "old-payment",
+      "status": "mismatch",
+      "reasons": [
+        "transaction_before_not_before"
+      ],
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "operation_id": null
+    },
+    {
+      "invoice_id": "ambiguous-native",
+      "status": "ambiguous",
+      "reasons": [
+        "multiple_matching_payments: specify operation_id"
+      ],
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "operation_id": null
+    },
+    {
+      "invoice_id": "reused-credit-a",
+      "status": "reused_operation",
+      "reasons": [
+        "reused_operation: the same network operation ID is claimed by multiple invoices"
+      ],
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "operation_id": "26847024523567105"
+    },
+    {
+      "invoice_id": "reused-credit-b",
+      "status": "reused_operation",
+      "reasons": [
+        "reused_operation: the same network operation ID is claimed by multiple invoices"
+      ],
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "operation_id": "26847024523567105"
+    }
+  ],
+  "summary": {
+    "total": 8,
+    "matched": 0,
+    "mismatch": 5,
+    "unavailable": 0,
+    "ambiguous": 1,
+    "reused_operation": 2
+  },
+  "generated_at": "2026-12-14T19:50:33.117019+00:00",
+  "manifest_sha256": "3cd5ffce69dbc30ea92db350b273d16609f6adcd43d6288831c3e61fad1926de",
+  "evidence_sha256": "af3c5490340aa425b70eeb66e2e650c6845a137e67ec9776c0cafa7ec89f4961",
+  "source": {
+    "kind": "untrusted_snapshot"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "network": "testnet",
+  "mode": "offline",
+  "warning": "Offline evidence is an untrusted snapshot; consistency checks do not prove settlement.",
+  "results": [
+    {
+      "invoice_id": "bounty-testusd",
+      "status": "matched",
+      "reasons": [
+        "classic_payment_matches_invoice"
+      ],
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "operation_id": "26847024523567105"
+    },
+    {
+      "invoice_id": "bounty-xlm",
+      "status": "matched",
+      "reasons": [
+        "classic_payment_matches_invoice"
+      ],
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "operation_id": "26847024523567106"
+    }
+  ],
+  "summary": {
+    "total": 2,
+    "matched": 2,
+    "mismatch": 0,
+    "unavailable": 0,
+    "ambiguous": 0,
+    "reused_operation": 0
+  },
+  "generated_at": "2026-12-14T19:50:32.869893+00:00",
+  "manifest_sha256": "fe0457a4614cc319314b3281e88db38317c3dc3f55d895551a0419e881b160f3",
+  "evidence_sha256": "af3c5490340aa425b70eeb66e2e650c6845a137e67ec9776c0cafa7ec89f4961",
+  "source": {
+    "kind": "untrusted_snapshot"
+  }
+}

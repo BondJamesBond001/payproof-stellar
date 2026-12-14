@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "network": "testnet",
+  "mode": "live",
+  "warning": "Live results describe an official Horizon HTTPS observation supplied by the caller; they are not independent ledger consensus verification.",
+  "results": [
+    {
+      "invoice_id": "wrong-issuer",
+      "status": "mismatch",
+      "reasons": [
+        "asset_issuer_mismatch"
+      ],
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "operation_id": null
+    },
+    {
+      "invoice_id": "wrong-amount",
+      "status": "mismatch",
+      "reasons": [
+        "amount_mismatch"
+      ],
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "operation_id": null
+    },
+    {
+      "invoice_id": "wrong-memo",
+      "status": "mismatch",
+      "reasons": [
+        "memo_bytes_mismatch"
+      ],
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "operation_id": null
+    },
+    {
+      "invoice_id": "wrong-payer",
+      "status": "mismatch",
+      "reasons": [
+        "payer_mismatch"
+      ],
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "operation_id": null
+    },
+    {
+      "invoice_id": "old-payment",
+      "status": "mismatch",
+      "reasons": [
+        "transaction_before_not_before"
+      ],
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "operation_id": null
+    },
+    {
+      "invoice_id": "ambiguous-native",
+      "status": "ambiguous",
+      "reasons": [
+        "multiple_matching_payments: specify operation_id"
+      ],
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "operation_id": null
+    },
+    {
+      "invoice_id": "reused-credit-a",
+      "status": "reused_operation",
+      "reasons": [
+        "reused_operation: the same network operation ID is claimed by multiple invoices"
+      ],
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "operation_id": "26847024523567105"
+    },
+    {
+      "invoice_id": "reused-credit-b",
+      "status": "reused_operation",
+      "reasons": [
+        "reused_operation: the same network operation ID is claimed by multiple invoices"
+      ],
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "operation_id": "26847024523567105"
+    }
+  ],
+  "summary": {
+    "total": 8,
+    "matched": 0,
+    "mismatch": 5,
+    "unavailable": 0,
+    "ambiguous": 1,
+    "reused_operation": 2
+  }
+}

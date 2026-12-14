@@ -1,0 +1,2 @@
+# Optional; runtime and offline tests use only the Python standard library.
+stellar-sdk==16.1.1

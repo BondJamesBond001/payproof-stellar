@@ -1,0 +1,15 @@
+{
+  "network": "testnet",
+  "monetary_value": 0,
+  "created_at": "2026-12-14T19:48:23.929135+00:00",
+  "tool": "tools/testnet_demo.py",
+  "sdk_version": "16.1.1",
+  "payout_transaction": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+  "trustline_transaction": "fc70155f29914ced508b69530f152b86f07b3bf25ff9220b3a2db864e1440fdd",
+  "horizon_transaction_url": "https://horizon-testnet.stellar.org/transactions/6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+  "horizon_operations_url": "https://horizon-testnet.stellar.org/transactions/6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9/operations?limit=200&order=asc",
+  "payer": "GDSY2TMTJEP7VJ3QVNTTLDV7XAHSVE4ZXRQVJOERZN5GUTVGG3XL7LE4",
+  "recipient": "GB2BIB4YD5L2VQKI36YWZHXQKVW6SLWEZO3E2JELZKPTND3LAFCQ3OAQ",
+  "channel": "GC6AZL2WS656EGMBYVVUQ3XE5YR2FGVTK4R3BE2EGIRKQYDXEJIHQO36",
+  "note": "Disposable testnet demonstration, not income. No private keys were stored. Testnet history can reset or be pruned. Saved evidence is a snapshot, not independent proof."
+}

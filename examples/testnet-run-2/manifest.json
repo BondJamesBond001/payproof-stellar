@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "network": "testnet",
+  "invoices": [
+    {
+      "payer": "GDSY2TMTJEP7VJ3QVNTTLDV7XAHSVE4ZXRQVJOERZN5GUTVGG3XL7LE4",
+      "recipient": "GB2BIB4YD5L2VQKI36YWZHXQKVW6SLWEZO3E2JELZKPTND3LAFCQ3OAQ",
+      "memo": {
+        "type": "text",
+        "value": "payproof-demo"
+      },
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "not_before": "2026-12-14T19:38:23.929135+00:00",
+      "not_after": "2026-12-14T19:58:23.929135+00:00",
+      "id": "bounty-testusd",
+      "amount": "25.0000000",
+      "asset": {
+        "type": "credit",
+        "code": "TESTUSD",
+        "issuer": "GDSY2TMTJEP7VJ3QVNTTLDV7XAHSVE4ZXRQVJOERZN5GUTVGG3XL7LE4"
+      },
+      "operation_id": "26847024523567105"
+    },
+    {
+      "payer": "GDSY2TMTJEP7VJ3QVNTTLDV7XAHSVE4ZXRQVJOERZN5GUTVGG3XL7LE4",
+      "recipient": "GB2BIB4YD5L2VQKI36YWZHXQKVW6SLWEZO3E2JELZKPTND3LAFCQ3OAQ",
+      "memo": {
+        "type": "text",
+        "value": "payproof-demo"
+      },
+      "transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+      "not_before": "2026-12-14T19:38:23.929135+00:00",
+      "not_after": "2026-12-14T19:58:23.929135+00:00",
+      "id": "bounty-xlm",
+      "amount": "3.1250000",
+      "asset": {
+        "type": "native"
+      },
+      "operation_id": "26847024523567106"
+    }
+  ]
+}

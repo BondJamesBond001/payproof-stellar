@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-12-14T19:54:10.725160+00:00",
+  "python": "3.13.14",
+  "unit_test_evidence": {
+    "command": "python -m unittest discover -s tests -q",
+    "last_observed_exit_code": 0,
+    "last_observed_tests_run": 62,
+    "note": "Observed in the preceding terminal run after all source fixes."
+  },
+  "offline_cli_checks": [
+    {
+      "manifest": "manifest.json",
+      "expected_exit_code": 0,
+      "observed_exit_code": 0,
+      "mode": "offline",
+      "summary": {
+        "total": 2,
+        "matched": 2,
+        "mismatch": 0,
+        "unavailable": 0,
+        "ambiguous": 0,
+        "reused_operation": 0
+      }
+    },
+    {
+      "manifest": "rejections.json",
+      "expected_exit_code": 1,
+      "observed_exit_code": 1,
+      "mode": "offline",
+      "summary": {
+        "total": 8,
+        "matched": 0,
+        "mismatch": 5,
+        "unavailable": 0,
+        "ambiguous": 1,
+        "reused_operation": 2
+      }
+    }
+  ],
+  "live_cli_evidence_file": "examples/testnet-run-2/live-report.json",
+  "live_cli_observed_at": "2026-12-14T19:50:41.704352+00:00",
+  "network_transaction_hash": "6c3ad5c34e8d19fcb7727930a4e0f0414a8514d1a527a2292f0601b7a35ec3e9",
+  "real_money_earned_usd": 0,
+  "submission_status": "draft_not_published_or_submitted"
+}
